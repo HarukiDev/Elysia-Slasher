@@ -1,3 +1,6 @@
 # Assets
 *.webp
 *.png
+
+# Local Netlify folder
+.netlify
