@@ -11,6 +11,8 @@
 Slash, shoot, and dash your way through room after room,<br>
 choose your powers, and defeat the **Slime King** 👑
 
+[![Play Now](https://img.shields.io/badge/%E2%96%B6_PLAY_NOW-FF3D7F?style=for-the-badge)](https://harukidev.github.io/Elysia-Slasher/)
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -41,9 +43,11 @@ choose your powers, and defeat the **Slime King** 👑
 
 ## 🚀 How to Play
 
-1. Download or clone this repository.
-2. Open `index.html` in your browser.
-3. Clear rooms, pick powers, and survive as long as you can.
+Click the **Play Now** button above, or open [https://harukidev.github.io/Elysia-Slasher/](https://harukidev.github.io/Elysia-Slasher/).
+
+To play offline, download this repository and open `index.html`.
+
+Clear rooms, pick powers, and survive as long as you can.
 
 ---
 
@@ -82,11 +86,10 @@ Play in **landscape** orientation.
 ├── index.html
 ├── css/
 │   └── style.css
-├── js/
-│   └── game.js
+├── js/          # 01-assets.js … 13-main.js
 └── assets/
-    └── map/
-        └── logo.webp
+    ├── map/     # map & UI
+    └── sprites/ # character
 ```
 
 ---

@@ -11,6 +11,8 @@
 Tebas, panah, dan dash melewati ruangan demi ruangan,<br>
 pilih kekuatanmu, lalu taklukkan **Raja Slime** 👑
 
+[![Main Sekarang](https://img.shields.io/badge/%E2%96%B6_MAIN_SEKARANG-FF3D7F?style=for-the-badge)](https://harukidev.github.io/Elysia-Slasher/)
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -41,9 +43,11 @@ pilih kekuatanmu, lalu taklukkan **Raja Slime** 👑
 
 ## 🚀 Cara Bermain
 
-1. Unduh atau clone repository ini.
-2. Buka `index.html` di browser.
-3. Selesaikan ruangan, pilih kekuatan, dan bertahan selama mungkin.
+Klik tombol **Main Sekarang** di atas, atau buka [https://harukidev.github.io/Elysia-Slasher/](https://harukidev.github.io/Elysia-Slasher/).
+
+Untuk main offline, unduh repository ini lalu buka `index.html`.
+
+Selesaikan ruangan, pilih kekuatan, dan bertahan selama mungkin.
 
 ---
 
@@ -82,11 +86,10 @@ Mainkan dalam posisi **lanskap**.
 ├── index.html
 ├── css/
 │   └── style.css
-├── js/
-│   └── game.js
+├── js/          # 01-assets.js … 13-main.js
 └── assets/
-    └── map/
-        └── logo.webp
+    ├── map/     # map & UI
+    └── sprites/ # karakter
 ```
 
 ---
