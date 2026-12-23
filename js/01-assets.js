@@ -1,7 +1,7 @@
 const SRC = {
 		idle: "assets/sprites/idle.webp",
 		run: "assets/sprites/run.webp",
-		quick: "assets/sprites/quick.webp",
+		quick: "assets/sprites/quick.webp?v=2",
 		charge: "assets/sprites/charge.webp",
 	},
 	g = c.getContext("2d"),
