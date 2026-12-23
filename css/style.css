@@ -22,12 +22,34 @@ body {
 		sans-serif;
 	text-align: center;
 }
+html,
+body {
+	height: 100%;
+	overflow: hidden;
+}
 canvas {
-	width: min(100%, 960px, 150vh);
-	aspect-ratio: 16/9;
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
 	display: block;
-	margin: auto;
 	touch-action: none;
+	user-select: none;
+	-webkit-user-select: none;
+	-webkit-touch-callout: none;
+}
+#rot {
+	display: none;
+	position: fixed;
+	left: 0;
+	right: 0;
+	bottom: 12%;
+	padding: 0 16px;
+	pointer-events: none;
+}
+@media (orientation: portrait) and (pointer: coarse) {
+	#rot {
+		display: block;
+	}
 }
 #pad {
 	display: flex;
